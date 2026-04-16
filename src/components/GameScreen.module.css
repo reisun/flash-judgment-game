@@ -1,0 +1,232 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+}
+
+/* HUD */
+.hud {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+}
+
+.hudItem {
+  white-space: nowrap;
+}
+
+/* Game Area */
+.gameArea {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 2rem;
+}
+
+/* Ready indicator (fixation cross) */
+.readyIndicator {
+  font-size: 3rem;
+  font-weight: 300;
+  color: var(--color-text-secondary);
+  user-select: none;
+}
+
+/* Stimulus */
+.centerDigit {
+  font-size: 5rem;
+  font-weight: 700;
+  color: var(--color-text);
+  user-select: none;
+  line-height: 1;
+}
+
+.peripheralMark {
+  position: absolute;
+  font-size: 2.5rem;
+  color: var(--color-accent);
+  user-select: none;
+}
+
+.up {
+  top: 15%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.down {
+  bottom: 15%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.left {
+  left: 15%;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.right {
+  right: 15%;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* Answer Area */
+.answerArea {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.question {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--color-text);
+  margin: 0;
+}
+
+.parityButtons {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.answerButton {
+  padding: 1rem 2.5rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+  border: 2px solid var(--color-primary);
+  border-radius: 12px;
+  background: transparent;
+  color: var(--color-primary);
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, transform 0.1s;
+  min-width: 120px;
+  min-height: 56px;
+}
+
+.answerButton:hover {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+.answerButton:active {
+  transform: scale(0.95);
+}
+
+/* Direction Buttons (cross layout) */
+.directionButtons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.dirMiddleRow {
+  display: flex;
+  gap: 3rem;
+}
+
+.dirButton {
+  width: 72px;
+  height: 72px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border: 2px solid var(--color-primary);
+  border-radius: 12px;
+  background: transparent;
+  color: var(--color-primary);
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, transform 0.1s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dirButton:hover {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+.dirButton:active {
+  transform: scale(0.95);
+}
+
+/* Feedback */
+.feedbackArea {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.feedbackIcon {
+  font-size: 5rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.correct {
+  color: var(--color-success);
+}
+
+.incorrect {
+  color: var(--color-error);
+}
+
+.feedbackDetail {
+  font-size: 1rem;
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .centerDigit {
+    font-size: 4rem;
+  }
+
+  .peripheralMark {
+    font-size: 2rem;
+  }
+
+  .up {
+    top: 20%;
+  }
+
+  .down {
+    bottom: 20%;
+  }
+
+  .left {
+    left: 10%;
+  }
+
+  .right {
+    right: 10%;
+  }
+
+  .answerButton {
+    padding: 0.875rem 2rem;
+    font-size: 1.1rem;
+    min-width: 100px;
+    min-height: 52px;
+  }
+
+  .dirButton {
+    width: 64px;
+    height: 64px;
+  }
+
+  .dirMiddleRow {
+    gap: 2rem;
+  }
+}
